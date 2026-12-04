@@ -36,7 +36,7 @@ Moduri de parcurgere:
 - **Varianta interactivă** (aproximativ 1–1,5 ore): slide-urile și aplicațiile din browser, cu feedback imediat.
 - **Varianta completă** (aproximativ 2–2,5 ore): în plus, exercițiile practice cu aplicațiile Office și programele recomandate.
 
-La final, vă rugăm să completați formularul de evaluare a impactului materialului.
+Dacă doriți să participați la studiul de evaluare a impactului materialului, evaluarea are trei momente (Microsoft Forms): testul inițial, înainte de a începe; formularul de evaluare, la final; opțional, un scurt formular după aproximativ două luni, despre ce ați reținut și/sau ce ați aplicat.
 
 - **Online:** deschideți pagina workshopului (GitHub Pages).
 - **Offline:** descărcați fișierul `index.html` și deschideți-l în browser (Chrome, Edge, Firefox).
