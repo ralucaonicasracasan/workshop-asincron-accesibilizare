@@ -1,18 +1,18 @@
 cff-version: 1.2.0
 message: "Dacă folosiți acest material, vă rugăm să îl citați folosind metadatele de mai jos."
 type: dataset
-title: "Adaptări de formă, de structură și formate alternative în accesibilizarea materialelor didactice pentru studenții cu dizabilități vizuale și cu dificultăți de citire: workshop interactiv asincron"
+title: "Adaptări de formă, de structură și formate alternative: spre un design universal al materialelor didactice, documentelor și prezentărilor pentru persoanele cu dizabilități vizuale sau cu dificultăți de citire"
 authors:
   - family-names: "Răcășan"
     given-names: "Raluca"
     affiliation: "Universitatea din Oradea"
-version: "1.0"
-date-released: "2026-11-24"
+version: "2.0"
+date-released: "2026-12-04"
 license: CC-BY-4.0
 doi: 10.5281/zenodo.24513588
-url: "https://ralucaonicasracasan.github.io/workshop-asincron-accesibilizare/"
+url: "https://ralucaonicasracasan.github.io/workshop-asincron-accesibilizare/v2/"
 repository-code: "https://github.com/ralucaonicasracasan/workshop-asincron-accesibilizare"
-abstract: "Workshop interactiv asincron pentru cadre didactice despre accesibilizarea materialelor didactice pentru studenții cu dizabilități vizuale și cu dificultăți de citire: adaptări de formă, adaptări de structură, formate alternative și tehnologii asistive. O parte dintre slide-uri au fost prezentate la Conferința psihologilor școlari, Oradea, 6 noiembrie 2026."
+abstract: "Workshop interactiv asincron pentru cadre didactice, voluntari și alți profesioniști, despre accesibilizarea materialelor didactice, a documentelor și a prezentărilor pentru persoanele cu dizabilități vizuale sau cu dificultăți de citire: adaptări de formă, adaptări de structură, formate alternative și tehnologii asistive. Variantă revizuită, extinsă și actualizată a unor conținuturi prezentate anterior de autoare la manifestări științifice (2024, 2026) și în activități de formare EU GREEN, WP7 (2025)."
 keywords:
   - accesibilitate
   - design universal

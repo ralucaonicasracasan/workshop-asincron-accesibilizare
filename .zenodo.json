@@ -1,0 +1,53 @@
+{
+  "title": "Adaptări de formă, de structură și formate alternative: spre un design universal al materialelor didactice, documentelor și prezentărilor pentru persoanele cu dizabilități vizuale sau cu dificultăți de citire",
+  "upload_type": "lesson",
+  "description": "<p><strong>Adaptări de formă, de structură și formate alternative: spre un design universal al materialelor didactice, documentelor și prezentărilor pentru persoanele cu dizabilități vizuale sau cu dificultăți de citire</strong><br>Lect. univ. dr. Raluca Răcășan · Universitatea din Oradea, Facultatea de Științe Sociale și Umane, Departamentul de Științe ale Educației</p><p>Workshop interactiv asincron destinat cadrelor didactice, voluntarilor și oricui dorește să realizeze materiale accesibile. Materialul este organizat în trei părți: adaptări de formă (contrast, culoare, mărime, spațiere, fonturi), adaptări de structură (titluri, liste, tabele, text alternativ, linkuri) și formate alternative și tehnologii asistive. Fiecare parte include slide-uri cu text complet și descrierea imaginilor, aplicații cu feedback imediat și exerciții practice.</p><p>Moduri de parcurgere: varianta rapidă, doar slide-urile (aproximativ 25–30 de minute); varianta interactivă, cu aplicațiile din browser (aproximativ 1–1,5 ore); varianta completă, inclusiv exercițiile practice cu aplicațiile Office și programele recomandate (aproximativ 2–2,5 ore). Răspunsurile la aplicații se salvează doar local, în browser. La final, participanții pot completa un formular de evaluare a impactului materialului (Microsoft Forms).</p><p>Parcurgeți workshopul online: <a href=\"https://ralucaonicasracasan.github.io/workshop-asincron-accesibilizare/v2/\">https://ralucaonicasracasan.github.io/workshop-asincron-accesibilizare/v2/</a><br>Arhiva de mai jos permite și utilizarea offline (fișierul index.html).</p><p>Acest workshop este o variantă nouă, revizuită și actualizată. Pornește de la lucrări și prezentări anterioare ale autoarei, dar conținuturile au fost reorganizate, extinse și actualizate, adaptate pentru parcurgere individuală și completate cu aplicații cu feedback imediat și cu exerciții practice pentru versiunile recente ale instrumentelor prezentate.</p><p>Lucrări și prezentări anterioare de la care a evoluat materialul și care conțin unele informații și elemente grafice comune:</p><ul><li>Răcășan, R. (2013). <em>Metodologia educării și instruirii deficienților vizuali</em> [Suport de curs dezvoltat în cadrul proiectului „Calitate, inovare, comunicare în sistemul de formare continuă a didacticienilor din învățământul superior”, POSDRU/87/1.3/S/63709].</li><li>Răcășan, R. (2024, 16–17 mai). <em>Accesibilizarea mediului informațional pentru elevi cu dizabilități vizuale</em> [Prezentare]. Simpozionul național cu participare internațională „Educație pentru viitor”, Oradea, România.</li><li>Răcășan, R. (2025, 28 mai). <em>Basics of informational environment accessibility for students with visual impairments</em> [Webinar]. EU GREEN Alliance, WP7 – Access, Diversity and Inclusion, University of Oradea. https://www.uoradea.ro/evenimente-eu-green-2025/</li><li>Răcășan, R. (2025, 19 noiembrie). <em>Realizarea formatelor digitale accesibilizate pentru studenții nevăzători sau ambliopi</em> [Workshop]. EU GREEN European Alliance, WP7 – „Acces, diversitate și incluziune”, Universitatea din Oradea. https://www.uoradea.ro/eu-green-pentru-accesul-la-educatie-academica-deschisa-persoanelor-cu-dificultati-de-vedere/</li><li>Răcășan, R. (2026, 6 noiembrie). <em>Adaptări de formă, de structură și formate alternative în accesibilizarea materialelor didactice pentru studenții cu dizabilități vizuale și cu dificultăți de citire</em> [Prezentare de lucrare]. Conferința Națională a Psihologilor Școlari, ediția a IX-a, „De la rădăcini la noi orizonturi – Trei decenii de psihologie academică la Universitatea din Oradea”, Oradea, România. https://www.anps.ro/index.php/descrierea-conferintei-2026</li></ul><p>Aplicația HTML a fost realizată cu asistența instrumentului de inteligență artificială Claude (Anthropic). Conținutul științific și sursele aparțin autoarei, care a verificat și revizuit integral materialul.</p>",
+  "notes": "Dacă folosiți acest material, vă rugăm să îl citați astfel: Răcășan, R. (2026). Adaptări de formă, de structură și formate alternative: spre un design universal al materialelor didactice, documentelor și prezentărilor pentru persoanele cu dizabilități vizuale sau cu dificultăți de citire [Workshop interactiv asincron]. Zenodo. https://doi.org/10.5281/zenodo.24513588",
+  "creators": [
+    {
+      "name": "Răcășan, Raluca",
+      "affiliation": "Universitatea din Oradea"
+    }
+  ],
+  "keywords": [
+    "accesibilitate",
+    "design universal",
+    "dizabilități vizuale",
+    "dislexie",
+    "formate alternative",
+    "tehnologii asistive",
+    "învățământ superior",
+    "DAISY",
+    "RoboBraille",
+    "materiale didactice accesibile",
+    "educație incluzivă",
+    "nevăzători",
+    "ambliopie",
+    "cititor de ecran",
+    "Braille",
+    "OCR",
+    "accessibility",
+    "accessible teaching materials",
+    "visual impairment",
+    "low vision",
+    "dyslexia",
+    "alternative formats",
+    "assistive technology",
+    "universal design for learning",
+    "universal design",
+    "inclusive education",
+    "higher education"
+  ],
+  "license": "cc-by-4.0",
+  "language": "ron",
+  "version": "2.0",
+  "publication_date": "2026-12-04",
+  "related_identifiers": [
+    {
+      "identifier": "https://ralucaonicasracasan.github.io/workshop-asincron-accesibilizare/v2/",
+      "relation": "isIdenticalTo",
+      "resource_type": "lesson",
+      "scheme": "url"
+    }
+  ]
+}
